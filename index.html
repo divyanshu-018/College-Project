@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyTrail Travels</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="logo">
+      <div class="logo-mark">ST</div>
+      <span>SkyTrail</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#search">Search</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <h1>Find your next escape.</h1>
+      <p>Discover curated trips with hand-picked stays, flights, and experiences across the globe.</p>
+      <div class="hero-tags">
+        <span class="pill pill-primary">Weekend Getaways</span>
+        <span class="pill pill-outline">Beach • Mountains • City</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <p class="hero-label">Featured Trip</p>
+      <h2>Bali Summer Retreat</h2>
+      <p class="hero-meta">7D • Flight + Hotel • Breakfast</p>
+      <p class="hero-price">From ₹55,000</p>
+      <p class="hero-note">Limited seats for June and July departures.</p>
+    </div>
+  </section>
+
+  <!-- SEARCH BAR -->
+  <section class="search-section" id="search">
+    <form class="search-form" onsubmit="return false;">
+      <div class="field">
+        <label for="search-input">Search destination</label>
+        <input type="text" id="search-input" placeholder="e.g. Bali, Paris, Goa" />
+      </div>
+
+      <div class="field">
+        <label for="region-select">Region</label>
+        <select id="region-select">
+          <option value="all">Any</option>
+          <option value="asia">Asia</option>
+          <option value="europe">Europe</option>
+          <option value="middle-east">Middle East</option>
+          <option value="india">India</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="budget-select">Budget</label>
+        <select id="budget-select">
+          <option value="all">Any</option>
+          <option value="budget">Under ₹30,000</option>
+          <option value="mid">₹30,000 – ₹80,000</option>
+          <option value="luxury">₹80,000+</option>
+        </select>
+      </div>
+    </form>
+  </section>
+
+  <!-- DESTINATION CARDS -->
+  <section class="dest-section" id="destinations">
+    <div class="dest-header">
+      <h2>Popular Destinations</h2>
+      <p>Use the search and filters above to quickly find your type of trip.</p>
+    </div>
+
+    <div class="dest-grid" id="dest-grid">
+      <!-- JS will inject cards -->
+    </div>
+
+    <p class="empty-text" id="empty-text" style="display: none;">
+      No trips match your filters. Try changing the search or budget.
+    </p>
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
